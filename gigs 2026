@@ -1,4 +1,18 @@
- <p><i>gigs july-dec 2026</i></p>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="css/styles.css"> 
+    <style>
+    body {
+      margin: 40px; /* Adds 40px of space on all four sides of the page */
+    }
+  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome</title>
+</head>
+<body>
+<p><i>gigs july-dec 2026</i></p>
     
     <p>12.20 kou okada four @ okuba (kobe)</p>
     <p>12.18 solo @ INIT (kobe)</p>
@@ -10,7 +24,8 @@
     <p>10.7 EWF trio  @ big apple (kobe)</p>
     <p>9.22 solo @ gallery yu (sanjo, niigata)</p>
     <p>7.31 nobuko tsugami quartet @ layla (himeji)</p>
-    <p>7.10 jam session host @ negikura (kobe)</p>
+    <p>7.10 jam session host @ negikura (kobe)</p></body>
+</html> 
     
     
     
